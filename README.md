@@ -2,10 +2,11 @@
 
 # Hi, I'm Nika Dobo 👋
 
-**Frontend / Full-Stack Developer (Next.js · React · TypeScript · Tailwind CSS · Python)**  
+**Frontend / Full-Stack Developer (Next.js · React · TypeScript · Tailwind CSS · Python · Vibe Coding)**  
 *1st-Year Data Science & Artificial Intelligence Student · Tbilisi, Georgia (UTC+4)*
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-nika--dobo.github.io-136F43?style=for-the-badge&logo=githubpages&logoColor=white)](https://nika-dobo.github.io/myProjects/)
+[![Portfolio Site](https://img.shields.io/badge/Portfolio-Live_Site-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://nika-dobo.github.io/nika-dobo-portfolio/)
+[![Live Portfolio](https://img.shields.io/badge/All_Projects-nika--dobo.github.io-136F43?style=for-the-badge&logo=githubpages&logoColor=white)](https://nika-dobo.github.io/myProjects/)
 [![Escape Room v2](https://img.shields.io/badge/Live_Demo-CIPHER%2F%2F50-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://hakaton-escape-room-v2.vercel.app)
 [![Python Learn](https://img.shields.io/badge/Live_Demo-Python_Learn-F59E0B?style=for-the-badge&logo=vercel&logoColor=white)](https://python-learn-self.vercel.app)
 
@@ -17,9 +18,9 @@
 
 - 🎓 Currently pursuing a Bachelor's degree in **Data Science & Artificial Intelligence** (1st year).
 - ⚡ Building responsive, interactive web applications with **React**, **Tailwind CSS**, and **JavaScript (ES6+)**, alongside foundational **Python** and **Node.js**.
-- 🤖 Experienced in **AI-assisted software engineering workflows** — pairing rapid prototyping with clean component architecture, debugging, and verification.
+- 🤖 Experienced in **Vibe Coding & AI-assisted software engineering workflows** — pairing rapid prototyping with clean component architecture, debugging, and verification.
 - 🌍 Open to **Remote (Worldwide / EMEA)** · **Part-Time / Contract / Flexible Async** opportunities.
-- 🗣️ Languages: **Georgian** (Native) · **Russian** (Fluent) · **English** (Intermediate — comfortable in async technical teams).
+- 🗣️ Languages: **Georgian** (Native) · **Russian** (Native-Level / Fluent) · **English** (Intermediate — comfortable in async technical teams) · **Japanese** (Beginner — just started learning).
 
 ---
 
@@ -71,5 +72,6 @@
 ### 📈 Current Focus
 
 - Deepening **Data Science & AI** foundations alongside university coursework.
-- Building full-stack **React + Tailwind + Python** applications and AI-integrated interfaces.
+- Building full-stack **React + Tailwind + Python** applications through **Vibe Coding** and AI-integrated interfaces.
+- Recently started learning **Japanese (日本語)** alongside tech and university studies.
 - Available for **remote contract / part-time / flexible** engineering and AI-coding evaluation roles.
